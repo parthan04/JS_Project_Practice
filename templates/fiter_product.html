@@ -1,0 +1,283 @@
+<section class="filter_product-section">
+
+    <!-- bottom header -->
+    <div class="bottom-header">
+
+        <div class="bottom-header-left">
+            <div class="d-flex justify-content-between align-item-center gap-2">Home <i class="bi bi-chevron-down"></i></div>
+            <div class="default-page d-flex justify-content-between align-item-center gap-2">Shop <i class="bi bi-chevron-down"></i></div>
+            <div class="default-page d-flex justify-content-between">Fruit & Vegetables</div>
+            <div class="d-flex justify-content-between">Beverages</div>
+            <div class="d-flex justify-content-between">Blog</div>
+            <div class="d-flex justify-content-between">Contact</div>
+        </div>
+
+        <div class="bottom-header-right">
+            <div class="bottom-header-right-left d-flex justify-content-between">
+               Trending Products <i class="bi bi-chevron-down"></i>
+            </div>
+            <div class="bottom-header-right-right d-flex justify-content-between gap-2">
+                Almost Finished
+                <div> <p>SALE</p> </div>
+                <i class="bi bi-chevron-down"></i>
+            </div>
+        </div>
+    </div>
+
+    <main>
+    <section>
+        <i class="bi bi-filter filter-hamburger-icon"></i>
+        <div class="path">
+            <span class="text-muted">Home</span> <span class="text-muted"> <i class="bi bi-chevron-right"></i></span> 
+            <span>Shop</span>
+        </div>
+    <!-- filter box -->
+    <div class="filter-box">
+
+
+        <!-- filter side bar -->
+        
+        <div class="main-filter-side-bar">
+            <div class="filter-side-bar">
+                <h5 class="mb-2">Widget price filter</h5>
+                
+                <!-- price filter -->
+                <div class="price-filter-container">
+                    <div class="price-filter">  
+                        <div class="price-filter-min">
+                            <div>Min price</div>
+                            <input type="text" id="minPrice">
+                        </div>
+                        <div>
+                            <h1>-</h1>
+                        </div>
+                        <div class="price-filter-max">
+                            <div>Max price</div>
+                            <input type="text" id="maxPrice">
+                        </div>
+                    </div>
+                    <div class="price-range mt-2">
+                        <div class="slider-track" id="sliderTrack"></div>
+
+                        <input type="range" id="minRange" min="0" max="100" value="0">
+                        <input type="range" id="maxRange" min="0" max="100" value="100">
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="prize-range-text">
+                            <span id="priceRangeText">Price:$0 - $30</span>
+                        </div>
+                        <div class="filter-btn mt-2">
+                            <button type="button" class="btn border-none" id="filterBtn">
+                                Filter
+                            </button>
+
+                            <button type="button" class="btn border-none d-none" id="clearPriceBtn">
+                                Clear Filter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- category filter -->
+                <div class="category-filter">
+                    <h3>Product Categories</h3>
+
+                    <ul class="category-list">
+                        <li>
+                        <label>
+                            <input type="checkbox" data-label="Fruits & Vegetables"/>
+                            <span class="custom-checkbox"></span>
+                            Fruits & Vegetables
+                        </label>
+                        <span class="plus">+</span>
+                        </li>
+
+                        <li>
+                        <label>
+                            <input type="checkbox" data-label="Baby & Pregnancy"/>
+                            <span class="custom-checkbox"></span>
+                            Baby & Pregnancy
+                        </label>
+                        </li>
+
+                        <li>
+                        <label>
+                            <input type="checkbox" data-label="Beverages"/>
+                            <span class="custom-checkbox"></span>
+                            Beverages
+                        </label>
+                        <span class="plus">+</span>
+                        </li>
+
+                        <li>
+                        <label>
+                            <input type="checkbox" data-label="Meats & Seafood"/>
+                            <span class="custom-checkbox"></span>
+                            Meats & Seafood
+                        </label>
+                        <span class="plus">+</span>
+                        </li>
+
+                        <li>
+                        <label>
+                            <input type="checkbox" data-label="Biscuits & Snacks"/>
+                            <span class="custom-checkbox"></span>
+                            Biscuits & Snacks
+                        </label>
+                        </li>
+
+                        <li>
+                        <label>
+                            <input type="checkbox" data-label="Breads & Bakery"/>
+                            <span class="custom-checkbox"></span>
+                            Breads & Bakery
+                        </label>
+                        <span class="plus">+</span>
+                        </li>
+
+                        <li>
+                        <label>
+                            <input type="checkbox" data-label="Breakfast & Dairy"/>
+                            <span class="custom-checkbox"></span>
+                            Breakfast & Dairy
+                        </label>
+                        <span class="plus">+</span>
+                        </li>
+
+                        <li>
+                        <label>
+                            <input type="checkbox" data-label="Frozen Foods"/>
+                            <span class="custom-checkbox"></span>
+                            Frozen Foods
+                        </label>
+                        </li>
+
+                        <li>
+                        <label>
+                            <input type="checkbox" data-label="Grocery & Staples"/>
+                            <span class="custom-checkbox"></span>
+                            Grocery & Staples
+                        </label>
+                        </li>
+
+                        <li>
+                        <label>
+                            <input type="checkbox" data-label="Healthcare"/>
+                            <span class="custom-checkbox"></span>
+                            Healthcare
+                        </label>
+                        </li>
+
+                        <li>
+                        <label>
+                            <input type="checkbox" data-label="Household Needs"/>
+                            <span class="custom-checkbox"></span>
+                            Household Needs
+                        </label>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- color filter -->
+                <div class="mt-3 color-filter-heading">Filter by Colors</div>
+                <div class="color-green-container">
+                    <div class="d-flex align-items-center gap-2">
+                        <div class="color-green"></div>
+                        <div>Green</div>
+                    </div>
+                    <div class="text-muted">
+                        (1)
+                    </div>
+                </div>
+
+                <!-- brand filter -->
+                <div class="mt-3 color-filter-heading">Filter by Brands</div>
+                <div class="brand-filter-container">
+                    <div class="brand-filter-container-left">
+                        <label>
+                            <input type="checkbox" />
+                            Fresh
+                        </label>
+                    </div>
+                    <div class="brand-filter-container-right text-muted">
+                        (1)
+                    </div>
+                </div>
+
+                <!-- product status filter -->
+                <div class="mt-3 color-filter-heading">Product Status</div>
+                <div class="product-status-filter-container mt-2">
+                    <div class="product-status-filter">
+                        <label>
+                            <input type="checkbox" />
+                            In Stock
+                        </label>
+                    </div>
+                    <div class="product-status-filter">
+                        <label>
+                            <input type="checkbox" />
+                            On Sale
+                        </label>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    </section>    
+        <section class="product-section">
+
+            <!-- filtered items message -->
+           <div id="filterMessage" class="filtered-items-message mb-4 d-flex align-item-center d-none">
+            
+            <div class="clear-all"> 
+                <i class="bi bi-x"></i> 
+                <span>Clear filters</span> 
+            </div>
+
+            <div id="filters" class="filter"></div>
+           </div>
+
+           <!-- HERO SECTION -->
+           <section class="hero-section">
+             <div class="hero-container">
+                <div class="hero-p">Only This Week</div>
+                <h1>Grocery store with different treasures</h1>
+                <p>We have prepared special discounts for you on grocery products...</p>
+                <button class="btn">Shop Now <i class="bi bi-arrow-right"></i></button>
+             </div>
+           </section>
+
+           <!-- Filter message -->
+            <div class="filter-message mt-2">
+                <p class="results-text" id="productcount">Showing all 16 results</p>
+
+                <div class="filter-actions">
+                    <div class="action-item-left">
+                        <span>Sort:</span>
+                        <strong>Sort by latest</strong>
+                    </div>
+
+                    <div class="divider"></div>
+
+                    <div class="action-item-right">
+                        <span>Show:</span>
+                        <strong>20 Items</strong>
+                    </div>
+
+                    <div class="view-icons">
+                        <i class="bi bi-grid-fill active"></i>
+                        <i class="bi bi-list"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- product grid -->
+            <div class="product-grid" id="productGrid">
+
+            </div>
+
+
+        </section>
+    </main>
+</section>
